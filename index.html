@@ -19,6 +19,8 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Pino Restau, cuisine béninoise à Abomey-Calavi">
 <meta name="twitter:description" content="Restaurant de cuisine béninoise au quartier Tankpè, Abomey-Calavi.">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,1258 +47,7 @@
   "url": "https://jospinpino.github.io/jospin-portfolio/pino-restau-site.html"
 }
 </script>
-<style>
-  :root {
-    --plum-950: #072b1a;
-    --plum-900: #0b3a24;
-    --plum-800: #11492e;
-    --gold-500: #e0a800;
-    --gold-300: #f5c518;
-    --basil-600: #0b7a43;
-    --paper-100: #fffdf6;
-    --paper-50: #ffffff;
-    --ink-900: #0d1f16;
-    --ink-700: #46564c;
-    --rule: rgba(13, 31, 22, 0.14);
 
-    --bg: var(--paper-100);
-    --bg-raised: var(--paper-50);
-    --text: var(--ink-900);
-    --text-soft: var(--ink-700);
-    --accent: #0b7a43;
-    --accent-strong: #08592f;
-    --secondary: #1a9a5a;
-    --hero-bg: var(--plum-950);
-    --hero-text: #ffffff;
-    --hero-text-soft: #cfe6d8;
-    --card-border: var(--rule);
-    --on-accent: #ffffff;
-    --on-secondary: #ffffff;
-    --map-filter: none;
-  }
-
-  * { box-sizing: border-box; }
-  html, body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-    overflow-x: hidden;
-  }
-  .serif {
-    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
-  }
-  .mono {
-    font-family: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
-    font-variant-numeric: tabular-nums;
-  }
-
-  h1, h2, h3 { text-wrap: balance; margin: 0; }
-
-  .hero {
-    background:
-      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(224,168,0,0.20), transparent 60%),
-      var(--hero-bg);
-    color: var(--hero-text);
-    padding: 88px 8vw 96px;
-    position: relative;
-  }
-  .hero-logo {
-    position: absolute;
-    top: 56px;
-    right: 8vw;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-    color: var(--gold-300);
-    opacity: 0.92;
-    text-align: center;
-  }
-  .hero-logo-name {
-    font-family: Georgia, "Iowan Old Style", serif;
-    font-style: italic;
-    font-size: 1.4rem;
-    line-height: 1.15;
-    color: var(--hero-text);
-    letter-spacing: 0.02em;
-  }
-  @media (max-width: 860px) {
-    .hero-logo { display: none; }
-  }
-
-  .eyebrow {
-    font-size: 0.8rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--gold-300);
-    margin-bottom: 22px;
-    font-weight: 600;
-  }
-  .hero h1 {
-    font-family: Georgia, "Iowan Old Style", serif;
-    font-style: italic;
-    font-weight: 400;
-    font-size: clamp(2.6rem, 6vw, 4.6rem);
-    line-height: 1.05;
-    max-width: 14ch;
-  }
-  .hero p.lede {
-    margin-top: 26px;
-    font-size: 1.2rem;
-    max-width: 46ch;
-    color: var(--hero-text-soft);
-    line-height: 1.6;
-  }
-  .hero-actions {
-    margin-top: 40px;
-    display: flex;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 14px 28px;
-    border-radius: 4px;
-    font-size: 0.98rem;
-    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-    font-weight: 600;
-    text-decoration: none;
-    border: 1px solid transparent;
-    cursor: pointer;
-  }
-  .btn-primary {
-    background: var(--gold-300);
-    color: var(--plum-950);
-  }
-  .btn-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 22px rgba(224,168,0,0.35);
-  }
-  .btn-ghost {
-    border-color: rgba(246,237,228,0.4);
-    color: var(--hero-text);
-    background: transparent;
-  }
-  .btn-ghost:hover {
-    background: rgba(246,237,228,0.08);
-    transform: translateY(-2px);
-  }
-
-  .hero-meta {
-    margin-top: 64px;
-    display: flex;
-    gap: 48px;
-    flex-wrap: wrap;
-    padding-top: 32px;
-    border-top: 1px solid rgba(246,237,228,0.16);
-  }
-  .hero-meta div { font-size: 0.92rem; color: var(--hero-text-soft); }
-  .hero-meta strong { display: block; color: var(--hero-text); font-size: 1.05rem; margin-bottom: 4px; font-weight: 600; }
-
-  .trust-strip {
-    background: var(--bg-raised);
-    border-bottom: 1px solid var(--card-border);
-    padding: 22px 8vw;
-  }
-  .trust-strip-inner {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px 40px;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  .trust-chip {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 0.88rem;
-    font-weight: 600;
-    color: var(--text-soft);
-  }
-  .trust-chip svg { color: var(--accent-strong); flex-shrink: 0; }
-  @media (max-width: 640px) {
-    .trust-strip-inner { justify-content: flex-start; }
-  }
-
-  section { padding: 84px 8vw; }
-  .section-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 24px;
-    margin-bottom: 48px;
-    flex-wrap: wrap;
-  }
-  .section-head h2 {
-    font-family: Georgia, "Iowan Old Style", serif;
-    font-style: italic;
-    font-size: clamp(1.8rem, 3.4vw, 2.6rem);
-    font-weight: 400;
-  }
-  .section-head .tag {
-    font-size: 0.78rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-    font-weight: 700;
-  }
-
-  .category-tabs {
-    position: sticky;
-    top: 64px;
-    z-index: 40;
-    display: flex;
-    gap: 10px;
-    overflow-x: auto;
-    padding: 14px 0 20px;
-    margin-bottom: 36px;
-    background: var(--bg);
-    border-bottom: 1px solid var(--card-border);
-    scrollbar-width: none;
-  }
-  .category-tabs::-webkit-scrollbar { display: none; }
-  .category-tabs a {
-    flex-shrink: 0;
-    padding: 9px 18px;
-    border-radius: 999px;
-    border: 1px solid var(--card-border);
-    color: var(--text-soft);
-    text-decoration: none;
-    font-size: 0.86rem;
-    font-weight: 600;
-    white-space: nowrap;
-    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-  }
-  .category-tabs a:hover {
-    border-color: rgba(224,168,0,0.5);
-    color: var(--text);
-  }
-  .category-tabs a.active {
-    background: var(--accent-strong);
-    border-color: var(--accent-strong);
-    color: var(--on-accent);
-  }
-  .menu-category {
-    scroll-margin-top: 132px;
-    margin-top: 52px;
-  }
-  .menu-category:first-child {
-    margin-top: 0;
-  }
-  .cat-title {
-    font-family: Georgia, "Iowan Old Style", serif;
-    font-style: italic;
-    font-weight: 400;
-    font-size: 1.35rem;
-    color: var(--text);
-    margin: 0 0 22px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--card-border);
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
-  }
-  .cat-title::before {
-    content: "";
-    width: 26px;
-    height: 2px;
-    background: var(--accent);
-    display: inline-block;
-  }
-  .dish-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-  }
-  .dish-card {
-    background: var(--bg-raised);
-    border: 1px solid var(--card-border);
-    border-radius: 6px;
-    overflow: hidden;
-    position: relative;
-    transform-style: preserve-3d;
-    transition: transform 0.35s cubic-bezier(.2,.8,.2,1), box-shadow 0.4s ease, border-color 0.4s ease;
-    will-change: transform;
-  }
-  .dish-card.tilting {
-    transition: box-shadow 0.4s ease, border-color 0.4s ease;
-  }
-  .dish-card:hover {
-    box-shadow: 0 24px 44px rgba(0,0,0,0.42);
-    border-color: rgba(224,168,0,0.55);
-  }
-  .dish-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    pointer-events: none;
-    opacity: 0;
-    background: radial-gradient(circle 160px at var(--mx, 50%) var(--my, 0%), rgba(255,255,255,0.22), transparent 70%);
-    transition: opacity 0.3s ease;
-  }
-  .dish-card:hover::before {
-    opacity: 1;
-  }
-  .dish-card::after {
-    content: "";
-    position: absolute;
-    left: 28%;
-    top: 46%;
-    width: 34px;
-    height: 50px;
-    background: radial-gradient(circle, rgba(255,255,255,0.55), transparent 72%);
-    filter: blur(5px);
-    opacity: 0;
-    pointer-events: none;
-    z-index: 1;
-  }
-  .dish-art {
-    height: 190px;
-    width: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.6s cubic-bezier(.2,.8,.2,1);
-  }
-  .dish-card:hover .dish-art {
-    transform: scale(1.08);
-  }
-  .dish-body { padding: 22px 24px 26px; }
-  .dish-body h3 { font-size: 1.15rem; font-weight: 700; }
-  .dish-body p { color: var(--text-soft); font-size: 0.95rem; line-height: 1.55; margin: 10px 0 16px; }
-  .dish-price { font-size: 1rem; font-weight: 700; color: var(--accent-strong); }
-
-  .story {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 64px;
-    align-items: center;
-  }
-  .story-art {
-    aspect-ratio: 4/5;
-    border-radius: 6px;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    position: relative;
-  }
-  .story p { font-size: 1.05rem; line-height: 1.75; color: var(--text-soft); margin: 0 0 18px; }
-  .story p:first-of-type { color: var(--text); font-size: 1.2rem; }
-
-  .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-  }
-  .gallery-item {
-    border-radius: 6px;
-    overflow: hidden;
-    aspect-ratio: 3/4;
-  }
-  .gallery-img {
-    width: 100%;
-    height: 100%;
-    aspect-ratio: 3/4;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.6s cubic-bezier(.2,.8,.2,1);
-  }
-  .gallery-item:hover .gallery-img {
-    transform: scale(1.1);
-  }
-
-  .testimonial-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-  }
-  .testimonial-card {
-    background: var(--bg-raised);
-    border: 1px solid var(--card-border);
-    border-radius: 6px;
-    padding: 28px 26px;
-    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-  }
-  .testimonial-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 16px 30px rgba(0,0,0,0.32);
-    border-color: rgba(224,168,0,0.4);
-  }
-  .testimonial-card .stars {
-    color: var(--gold-300);
-    letter-spacing: 2px;
-    margin-bottom: 14px;
-    font-size: 0.95rem;
-  }
-  .testimonial-card p {
-    font-size: 1rem;
-    line-height: 1.65;
-    color: var(--text);
-    margin: 0 0 16px;
-  }
-  .testimonial-name {
-    font-size: 0.85rem;
-    color: var(--text-soft);
-    font-weight: 600;
-  }
-
-  .features { background: var(--bg-raised); }
-  .feature-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 28px;
-  }
-  .feature-card {
-    background: var(--bg);
-    border: 1px solid var(--card-border);
-    border-radius: 6px;
-    padding: 30px 26px;
-    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-  }
-  .feature-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 16px 30px rgba(0,0,0,0.28);
-    border-color: rgba(224,168,0,0.4);
-  }
-  .feature-icon {
-    width: 52px;
-    height: 52px;
-    border-radius: 50%;
-    background: rgba(224,168,0,0.12);
-    color: var(--accent-strong);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 18px;
-  }
-  .feature-card h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 10px; }
-  .feature-card p { color: var(--text-soft); font-size: 0.92rem; line-height: 1.6; margin: 0; }
-  @media (max-width: 860px) {
-    .feature-grid { grid-template-columns: 1fr 1fr; }
-  }
-  @media (max-width: 560px) {
-    .feature-grid { grid-template-columns: 1fr; }
-  }
-
-  .faq-list { max-width: 820px; }
-  .faq-item {
-    border-bottom: 1px solid var(--card-border);
-    padding: 22px 0;
-  }
-  .faq-item summary {
-    cursor: pointer;
-    list-style: none;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    font-size: 1.05rem;
-    font-weight: 600;
-    color: var(--text);
-  }
-  .faq-item summary::-webkit-details-marker { display: none; }
-  .faq-item summary::after {
-    content: "+";
-    font-size: 1.4rem;
-    font-weight: 400;
-    color: var(--accent-strong);
-    transition: transform 0.25s ease;
-    flex-shrink: 0;
-  }
-  .faq-item[open] summary::after { transform: rotate(45deg); }
-  .faq-item p {
-    margin: 14px 0 0;
-    color: var(--text-soft);
-    font-size: 0.95rem;
-    line-height: 1.65;
-    max-width: 68ch;
-  }
-
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1.3fr 1fr;
-    gap: 48px;
-    align-items: start;
-  }
-  .contact-side {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-  .contact-map {
-    border-radius: 8px;
-    overflow: hidden;
-    border: 1px solid var(--card-border);
-    aspect-ratio: 4/3;
-  }
-  .contact-map iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
-    display: block;
-    filter: var(--map-filter, none);
-  }
-  .contact-quick {
-    background: var(--bg-raised);
-    border: 1px solid var(--card-border);
-    border-radius: 8px;
-    padding: 26px 28px;
-  }
-  .contact-quick h3 {
-    font-size: 0.8rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-    margin-bottom: 14px;
-    font-weight: 700;
-  }
-  .contact-quick address { margin-bottom: 10px; }
-  .contact-quick .mono { margin: 0 0 6px; font-size: 0.98rem; }
-  .contact-quick .fine { margin: 0; color: var(--text-soft); font-size: 0.85rem; }
-  @media (max-width: 860px) {
-    .contact-grid { grid-template-columns: 1fr; }
-  }
-
-  .res-form {
-    max-width: 720px;
-    background: var(--bg-raised);
-    border: 1px solid var(--card-border);
-    border-radius: 8px;
-    padding: 40px;
-  }
-  .res-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-    margin-bottom: 22px;
-  }
-  .res-form label {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    font-size: 0.88rem;
-    color: var(--text-soft);
-  }
-  .res-message { margin-bottom: 26px; }
-  .res-form input, .res-form textarea {
-    font-family: inherit;
-    font-size: 0.98rem;
-    color: var(--text);
-    background: var(--bg);
-    border: 1px solid var(--card-border);
-    border-radius: 5px;
-    padding: 11px 14px;
-    outline: none;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease;
-  }
-  .res-form input:focus, .res-form textarea:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(224,168,0,0.18);
-  }
-  .res-form textarea { resize: vertical; min-height: 80px; }
-  .res-actions {
-    display: flex;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-  .res-submit {
-    border: none;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .res-submit:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-    transform: none !important;
-  }
-  .btn-whatsapp {
-    border: none;
-    cursor: pointer;
-    font-family: inherit;
-    background: #25D366;
-    color: #0b2b17;
-  }
-  .btn-whatsapp:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 22px rgba(37,211,102,0.35);
-  }
-  .res-status {
-    margin: 16px 0 0;
-    font-size: 0.92rem;
-    min-height: 1.2em;
-  }
-  .res-status.ok { color: var(--secondary); }
-  .res-status.err { color: #d9564a; }
-
-  @media (max-width: 640px) {
-    .res-grid { grid-template-columns: 1fr; }
-    .res-form { padding: 28px 22px; }
-  }
-
-  .info-bar {
-    background: var(--bg-raised);
-    border-top: 1px solid var(--card-border);
-    border-bottom: 1px solid var(--card-border);
-    padding: 64px 8vw;
-    display: grid;
-    grid-template-columns: 1.1fr 1fr 1fr;
-    gap: 48px;
-  }
-  .info-bar h3 {
-    font-size: 0.8rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-    margin-bottom: 18px;
-    font-weight: 700;
-  }
-  .hours-row {
-    display: flex;
-    justify-content: space-between;
-    padding: 9px 0;
-    border-bottom: 1px dashed var(--card-border);
-    font-size: 0.95rem;
-  }
-  .hours-row:last-child { border-bottom: none; }
-  address { font-style: normal; line-height: 1.7; font-size: 1rem; }
-
-  footer {
-    padding: 64px 8vw 40px;
-    background: var(--bg-raised);
-    border-top: 1px solid var(--card-border);
-  }
-  footer .brand { font-family: Georgia, serif; font-style: italic; font-size: 1.3rem; }
-  footer .fine { color: var(--text-soft); font-size: 0.85rem; }
-  .footer-grid {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: 40px;
-    padding-bottom: 40px;
-  }
-  .footer-brand .brand { margin-bottom: 12px; }
-  .footer-brand p.fine { max-width: 36ch; line-height: 1.6; }
-  .footer-col h4 {
-    font-size: 0.78rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent-strong);
-    margin: 0 0 16px;
-    font-weight: 700;
-  }
-  .footer-col {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .footer-col a, .footer-col span.fine {
-    color: var(--text-soft);
-    text-decoration: none;
-    font-size: 0.92rem;
-  }
-  .footer-col a:hover { color: var(--accent-strong); }
-  .footer-bottom {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    padding-top: 28px;
-    border-top: 1px solid var(--card-border);
-  }
-  @media (max-width: 860px) {
-    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
-  }
-  .photo-credits {
-    width: 100%;
-    margin-top: 4px;
-  }
-  .photo-credits summary {
-    cursor: pointer;
-    color: var(--text-soft);
-    font-size: 0.72rem;
-    opacity: 0.6;
-    list-style: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-  }
-  .photo-credits summary::-webkit-details-marker { display: none; }
-  .photo-credits summary::after {
-    content: "\25b8";
-    font-size: 0.65rem;
-    transition: transform 0.2s ease;
-  }
-  .photo-credits[open] summary::after {
-    transform: rotate(90deg);
-  }
-  .photo-credits:hover summary { opacity: 1; }
-
-  .hero-steam {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    opacity: 0.55;
-    mix-blend-mode: screen;
-    z-index: 0;
-  }
-  .hero-logo {
-    z-index: 1;
-  }
-  .hero .eyebrow, .hero h1, .hero .lede, .hero-meta {
-    position: relative;
-    z-index: 1;
-  }
-  .hero-actions {
-    position: relative;
-    z-index: 2;
-  }
-
-  .ticker {
-    background: var(--plum-900);
-    border-top: 1px solid rgba(224,168,0,0.25);
-    border-bottom: 1px solid rgba(224,168,0,0.25);
-    overflow: hidden;
-    padding: 14px 0;
-  }
-  .ticker-track {
-    display: flex;
-    gap: 56px;
-    width: max-content;
-    animation: tickerScroll 26s linear infinite;
-  }
-  .ticker-track span {
-    font-family: Georgia, "Iowan Old Style", serif;
-    font-style: italic;
-    font-size: 1.05rem;
-    color: var(--gold-300);
-    white-space: nowrap;
-    letter-spacing: 0.02em;
-  }
-  @keyframes tickerScroll {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-  .ticker:hover .ticker-track {
-    animation-play-state: paused;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .ticker-track { animation: none; }
-  }
-
-  @keyframes heroFadeUp {
-    from { opacity: 0; transform: translateY(18px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes revealUp {
-    from { opacity: 0; transform: translateY(22px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .hero-logo, .eyebrow, .hero h1, .hero .lede, .hero-actions, .hero-meta {
-      animation: heroFadeUp 0.8s cubic-bezier(.2,.8,.2,1) both;
-    }
-    .eyebrow { animation-delay: 0.05s; }
-    .hero h1 { animation-delay: 0.16s; }
-    .hero .lede { animation-delay: 0.32s; }
-    .hero-actions { animation-delay: 0.46s; }
-    .hero-meta { animation-delay: 0.58s; }
-    .hero-logo { animation-delay: 0.64s; }
-
-    .reveal {
-      opacity: 0;
-      animation: revealUp 0.7s cubic-bezier(.2,.8,.2,1) both;
-      animation-play-state: paused;
-    }
-    .reveal.is-visible {
-      animation-play-state: running;
-    }
-    .dish-row .reveal:nth-child(3n+1) { animation-delay: 0s; }
-    .dish-row .reveal:nth-child(3n+2) { animation-delay: 0.1s; }
-    .dish-row .reveal:nth-child(3n+3) { animation-delay: 0.2s; }
-
-    .dish-card::after {
-      animation: dishSteam 5s ease-in-out infinite;
-    }
-    .dish-card:nth-child(3n+1)::after { animation-delay: 0s; }
-    .dish-card:nth-child(3n+2)::after { animation-delay: 1.6s; }
-    .dish-card:nth-child(3n+3)::after { animation-delay: 3.2s; }
-    .gallery-grid .reveal:nth-child(1) { animation-delay: 0s; }
-    .gallery-grid .reveal:nth-child(2) { animation-delay: 0.1s; }
-    .gallery-grid .reveal:nth-child(3) { animation-delay: 0.2s; }
-    .gallery-grid .reveal:nth-child(4) { animation-delay: 0.3s; }
-    .feature-grid .reveal:nth-child(1) { animation-delay: 0s; }
-    .feature-grid .reveal:nth-child(2) { animation-delay: 0.1s; }
-    .feature-grid .reveal:nth-child(3) { animation-delay: 0.2s; }
-    .feature-grid .reveal:nth-child(4) { animation-delay: 0.3s; }
-    .testimonial-row .reveal:nth-child(1) { animation-delay: 0s; }
-    .testimonial-row .reveal:nth-child(2) { animation-delay: 0.12s; }
-    .testimonial-row .reveal:nth-child(3) { animation-delay: 0.24s; }
-  }
-  @keyframes dishSteam {
-    0% { opacity: 0; transform: translateY(0) scale(0.8); }
-    18% { opacity: 0.5; }
-    75% { opacity: 0.12; }
-    100% { opacity: 0; transform: translateY(-60px) scale(1.35); }
-  }
-
-  @media (max-width: 860px) {
-    .dish-row { grid-template-columns: 1fr; }
-    .story { grid-template-columns: 1fr; }
-    .info-bar { grid-template-columns: 1fr; }
-    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
-    .testimonial-row { grid-template-columns: 1fr; }
-  }
-
-  .add-cart-btn {
-    margin-top: 14px;
-    width: 100%;
-    padding: 10px 14px;
-    border-radius: 5px;
-    border: 1px solid var(--accent-strong);
-    background: transparent;
-    color: var(--accent-strong);
-    font-family: inherit;
-    font-size: 0.85rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background 0.2s ease, color 0.2s ease;
-  }
-  .add-cart-btn:hover { background: var(--accent-strong); color: var(--on-accent); }
-  .add-cart-btn.just-added { background: var(--secondary); border-color: var(--secondary); color: var(--on-secondary); }
-
-  .wine-intro {
-    color: var(--text-soft);
-    font-size: 0.98rem;
-    margin: -28px 0 36px;
-  }
-  .wine-note {
-    margin: 32px 0 0;
-    font-size: 0.8rem;
-    color: var(--text-soft);
-    opacity: 0.75;
-  }
-
-  .cart-fab {
-    position: fixed;
-    right: 26px;
-    bottom: 26px;
-    z-index: 60;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background: var(--hero-bg);
-    color: var(--paper-100);
-    border: 1px solid var(--gold-300);
-    border-radius: 999px;
-    padding: 14px 22px;
-    cursor: pointer;
-    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
-    font-family: inherit;
-    font-size: 0.95rem;
-    font-weight: 600;
-  }
-  .cart-fab .cart-badge {
-    background: var(--gold-300);
-    color: var(--hero-bg);
-    border-radius: 999px;
-    min-width: 22px;
-    height: 22px;
-    padding: 0 6px;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.78rem;
-    font-weight: 700;
-  }
-  .cart-fab .cart-badge.show { display: inline-flex; }
-
-  .cart-overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(10,5,9,0.55);
-    z-index: 70;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.25s ease;
-  }
-  .cart-overlay.open { opacity: 1; pointer-events: auto; }
-
-  .cart-drawer {
-    position: fixed;
-    top: 0;
-    right: 0;
-    height: 100%;
-    width: min(440px, 100vw);
-    background: var(--bg);
-    z-index: 80;
-    transform: translateX(100%);
-    transition: transform 0.3s ease;
-    display: flex;
-    flex-direction: column;
-    box-shadow: -20px 0 50px rgba(0,0,0,0.3);
-  }
-  .cart-drawer.open { transform: translateX(0); }
-  .cart-drawer-head {
-    padding: 26px 28px 20px;
-    border-bottom: 1px solid var(--card-border);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .cart-drawer-head h3 {
-    font-family: Georgia, "Iowan Old Style", serif;
-    font-style: italic;
-    font-size: 1.4rem;
-    margin: 0;
-    color: var(--text);
-  }
-  .cart-close {
-    background: none;
-    border: none;
-    color: var(--text-soft);
-    font-size: 1.6rem;
-    line-height: 1;
-    cursor: pointer;
-    padding: 4px;
-  }
-  .cart-body {
-    flex: 1;
-    overflow-y: auto;
-    padding: 22px 28px;
-  }
-  .cart-empty {
-    color: var(--text-soft);
-    font-size: 0.95rem;
-    padding: 40px 0;
-    text-align: center;
-  }
-  .cart-item {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 6px 14px;
-    padding: 16px 0;
-    border-bottom: 1px solid var(--card-border);
-  }
-  .cart-item-name { font-weight: 600; font-size: 0.95rem; color: var(--text); }
-  .cart-item-price { font-size: 0.85rem; color: var(--text-soft); }
-  .cart-item-controls {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    grid-column: 1 / -1;
-  }
-  .qty-btn {
-    width: 26px; height: 26px;
-    border-radius: 5px;
-    border: 1px solid var(--card-border);
-    background: var(--bg-raised);
-    color: var(--text);
-    cursor: pointer;
-    font-size: 1rem;
-    line-height: 1;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .qty-value { min-width: 20px; text-align: center; font-size: 0.9rem; }
-  .cart-item-remove {
-    margin-left: auto;
-    background: none;
-    border: none;
-    color: var(--text-soft);
-    font-size: 0.8rem;
-    text-decoration: underline;
-    cursor: pointer;
-  }
-  .cart-item-total { font-size: 0.9rem; font-weight: 700; color: var(--accent-strong); align-self: start; }
-
-  .cart-summary {
-    padding: 18px 28px 26px;
-    border-top: 1px solid var(--card-border);
-  }
-  .cart-total-row {
-    display: flex;
-    justify-content: space-between;
-    font-size: 1.1rem;
-    font-weight: 700;
-    margin-bottom: 18px;
-  }
-  .cart-mini-form { display: flex; flex-direction: column; gap: 14px; margin-bottom: 16px; }
-  .cart-mini-form label { display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; color: var(--text-soft); }
-  .cart-mini-form input, .cart-mini-form select, .cart-mini-form textarea {
-    font-family: inherit;
-    font-size: 0.95rem;
-    color: var(--text);
-    background: var(--bg-raised);
-    border: 1px solid var(--card-border);
-    border-radius: 5px;
-    padding: 10px 12px;
-    outline: none;
-  }
-  .cart-mini-form input:focus, .cart-mini-form select:focus, .cart-mini-form textarea:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(224,168,0,0.18);
-  }
-  .cart-actions { display: flex; flex-direction: column; gap: 10px; }
-  .cart-actions .btn { width: 100%; justify-content: center; }
-
-  @media (max-width: 480px) {
-    .cart-drawer { width: 100vw; }
-    .cart-fab span.cart-fab-label { display: none; }
-  }
-
-  .menu-dropdown {
-    position: relative;
-    display: inline-block;
-  }
-  .menu-dropdown-toggle {
-    font-family: inherit;
-  }
-  .menu-dropdown-caret {
-    font-size: 0.7em;
-    margin-left: 4px;
-    display: inline-block;
-    transition: transform 0.2s ease;
-  }
-  .menu-dropdown.open .menu-dropdown-caret {
-    transform: rotate(180deg);
-  }
-  .menu-dropdown-list {
-    position: absolute;
-    top: calc(100% + 10px);
-    left: 0;
-    min-width: 240px;
-    background: var(--bg-raised);
-    border: 1px solid var(--card-border);
-    border-radius: 8px;
-    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
-    padding: 8px;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-6px);
-    transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
-    z-index: 40;
-  }
-  .menu-dropdown.open .menu-dropdown-list,
-  .menu-dropdown:hover .menu-dropdown-list,
-  .menu-dropdown:focus-within .menu-dropdown-list {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-  .menu-dropdown-list a {
-    display: block;
-    padding: 10px 14px;
-    border-radius: 5px;
-    color: var(--text);
-    text-decoration: none;
-    font-size: 0.92rem;
-    font-weight: 600;
-  }
-  .menu-dropdown-list a:hover,
-  .menu-dropdown-list a:focus {
-    background: var(--accent);
-    color: var(--plum-950);
-  }
-
-  html { scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-  }
-  section[id], .hero { scroll-margin-top: 76px; }
-
-  :focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
-  .skip-link {
-    position: absolute;
-    left: 12px;
-    top: -60px;
-    background: var(--gold-300);
-    color: var(--plum-950);
-    padding: 10px 18px;
-    border-radius: 4px;
-    font-weight: 700;
-    font-size: 0.9rem;
-    text-decoration: none;
-    z-index: 200;
-    transition: top 0.2s ease;
-  }
-  .skip-link:focus {
-    top: 12px;
-  }
-
-  .site-nav {
-    position: sticky;
-    top: 0;
-    z-index: 90;
-    background: var(--hero-bg);
-    border-bottom: 1px solid rgba(224,168,0,0.22);
-    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
-  }
-  .site-nav-inner {
-    max-width: 1400px;
-    margin: 0 auto;
-    padding: 0 8vw;
-    height: 64px;
-    display: flex;
-    align-items: center;
-    gap: 32px;
-  }
-  .site-nav-brand {
-    font-family: Georgia, "Iowan Old Style", serif;
-    font-style: italic;
-    font-size: 1.15rem;
-    color: var(--hero-text);
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .site-nav-links {
-    display: flex;
-    gap: 26px;
-    flex: 1;
-  }
-  .site-nav-links a {
-    color: var(--hero-text-soft);
-    text-decoration: none;
-    font-size: 0.92rem;
-    font-weight: 600;
-    white-space: nowrap;
-    transition: color 0.2s ease;
-  }
-  .site-nav-links a:hover { color: var(--gold-300); }
-  .site-nav-actions {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .site-nav-icon-btn {
-    position: relative;
-    width: 38px;
-    height: 38px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 999px;
-    border: 1px solid rgba(246,237,228,0.25);
-    background: transparent;
-    color: var(--hero-text);
-    cursor: pointer;
-    transition: border-color 0.2s ease, background 0.2s ease;
-  }
-  .site-nav-icon-btn:hover {
-    border-color: var(--gold-300);
-    background: rgba(224,168,0,0.12);
-  }
-  .site-nav-cart-badge {
-    position: absolute;
-    top: -4px;
-    right: -4px;
-    background: var(--gold-300);
-    color: var(--plum-950);
-    border-radius: 999px;
-    min-width: 16px;
-    height: 16px;
-    padding: 0 4px;
-    font-size: 0.65rem;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .site-nav-burger {
-    display: none;
-    flex-direction: column;
-    justify-content: center;
-    gap: 5px;
-    width: 38px;
-    height: 38px;
-    border-radius: 8px;
-    border: 1px solid rgba(246,237,228,0.25);
-    background: transparent;
-    cursor: pointer;
-    padding: 0;
-  }
-  .site-nav-burger span {
-    display: block;
-    width: 18px;
-    height: 2px;
-    margin: 0 auto;
-    background: var(--hero-text);
-    transition: transform 0.25s ease, opacity 0.25s ease;
-  }
-  .site-nav-burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-  .site-nav-burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-  .site-nav-burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-  .site-nav-mobile {
-    display: none;
-    flex-direction: column;
-    padding: 8px 8vw 20px;
-    gap: 4px;
-    background: var(--hero-bg);
-    border-top: 1px solid rgba(224,168,0,0.18);
-  }
-  .site-nav-mobile a {
-    color: var(--hero-text);
-    text-decoration: none;
-    font-size: 0.98rem;
-    font-weight: 600;
-    padding: 12px 6px;
-    border-bottom: 1px solid rgba(246,237,228,0.08);
-  }
-  .site-nav.mobile-open .site-nav-mobile { display: flex; }
-
-  .back-to-top {
-    position: fixed;
-    right: 26px;
-    bottom: 96px;
-    z-index: 55;
-    width: 44px;
-    height: 44px;
-    border-radius: 999px;
-    background: var(--bg-raised);
-    border: 1px solid var(--card-border);
-    color: var(--text);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    box-shadow: 0 10px 24px rgba(0,0,0,0.25);
-    opacity: 0;
-    pointer-events: none;
-    transform: translateY(8px);
-    transition: opacity 0.25s ease, transform 0.25s ease;
-  }
-  .back-to-top.show {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translateY(0);
-  }
-
-  @media (max-width: 860px) {
-    .site-nav-links { display: none; }
-    .site-nav-burger { display: flex; }
-    .back-to-top { right: 18px; bottom: 84px; width: 40px; height: 40px; }
-  }
-  @media (max-width: 480px) {
-    .site-nav-inner { padding: 0 5vw; gap: 14px; }
-    .site-nav-actions { gap: 6px; }
-  }
-  @media (max-width: 480px) {
-    .hero-actions { flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
-    .hero-actions .btn, .menu-dropdown, .menu-dropdown-toggle { width: 100%; }
-    .menu-dropdown-list { left: 0; right: 0; min-width: 0; width: 100%; }
-    .hero h1 { max-width: 100%; }
-    .hero-meta { gap: 24px; }
-  }
-</style>
 </head>
 <body>
 
@@ -1429,7 +180,7 @@
     <h3 class="cat-title">Entrées & accompagnements</h3>
     <div class="dish-row">
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/alloco-banane-plantain-frite.jpg" alt="">
       <div class="dish-body">
         <h3>Alloco, banane plantain frite</h3>
         <p>Banane plantain mûre frite à l'huile de palme, sauce tomate épicée maison.</p>
@@ -1438,7 +189,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%281%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/salade-fraicheur-tomate-concombre.jpg" alt="">
       <div class="dish-body">
         <h3>Salade fraîcheur tomate-concombre</h3>
         <p>Tomates et concombre du marché, herbes fraîches, filet de citron.</p>
@@ -1447,7 +198,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%282%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/salade-de-chou-croquante.jpg" alt="">
       <div class="dish-body">
         <h3>Salade de chou croquante</h3>
         <p>Chou blanc finement émincé, sauce crémeuse maison.</p>
@@ -1456,7 +207,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%283%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/samoussas-maison-sauce-pimentee.jpg" alt="">
       <div class="dish-body">
         <h3>Samoussas maison, sauce pimentée</h3>
         <p>Feuilletés croustillants farcis, servis avec sauces maison.</p>
@@ -1465,7 +216,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%284%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/pain-grille-a-l-ail.jpg" alt="">
       <div class="dish-body">
         <h3>Pain grillé à l'ail</h3>
         <p>Tranches de pain croustillant grillées au beurre à l'ail et herbes.</p>
@@ -1474,7 +225,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%285%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/veloute-de-carottes.jpg" alt="">
       <div class="dish-body">
         <h3>Velouté de carottes</h3>
         <p>Velouté onctueux de carottes fraîches, touche de gingembre.</p>
@@ -1488,7 +239,7 @@
     <h3 class="cat-title">Plats principaux</h3>
     <div class="dish-row">
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%286%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/poisson-braise-sauce-piment.jpg" alt="">
       <div class="dish-body">
         <h3>Poisson braisé, sauce piment</h3>
         <p>Tilapia grillé au feu de bois, piment frais, oignons caramélisés, banane plantain.</p>
@@ -1497,7 +248,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%287%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/riz-au-gras-viande-de-boeuf.jpg" alt="">
       <div class="dish-body">
         <h3>Riz au gras, viande de bœuf</h3>
         <p>Riz mijoté à la tomate et aux épices locales, servi avec bœuf braisé et légumes.</p>
@@ -1506,7 +257,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%288%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/sauce-gboma-pate-rouge.jpg" alt="">
       <div class="dish-body">
         <h3>Sauce gboma, pâte rouge</h3>
         <p>Épinard local mijoté, poisson fumé et crevettes séchées, pâte de maïs artisanale.</p>
@@ -1515,7 +266,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%289%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/brochettes-de-boeuf-grillees.jpg" alt="">
       <div class="dish-body">
         <h3>Brochettes de bœuf grillées</h3>
         <p>Brochettes marinées aux épices, servies avec frites maison et sauce pimentée.</p>
@@ -1524,7 +275,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2810%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/poulet-braise-epices-locales.jpg" alt="">
       <div class="dish-body">
         <h3>Poulet braisé, épices locales</h3>
         <p>Cuisses de poulet marinées et grillées, croûte épicée, oignons confits.</p>
@@ -1533,7 +284,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2811%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/riz-jollof-legumes-et-oeuf.jpg" alt="">
       <div class="dish-body">
         <h3>Riz jollof, légumes et œuf</h3>
         <p>Riz sauté à la tomate façon Ouest-africain, légumes verts et œuf mollet.</p>
@@ -1542,7 +293,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2812%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/pate-rouge-igname-pilee.jpg" alt="">
       <div class="dish-body">
         <h3>Pâte rouge, igname pilée</h3>
         <p>Igname pilée traditionnelle, sauce tomate relevée et morceaux de viande.</p>
@@ -1551,7 +302,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2813%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/sauce-gombo-poisson-fume.jpg" alt="">
       <div class="dish-body">
         <h3>Sauce gombo, poisson fumé</h3>
         <p>Gombo frais mijoté, poisson fumé effiloché, servi avec sa base parfumée.</p>
@@ -1560,7 +311,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2814%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/crevettes-grillees-citron-confit.jpg" alt="">
       <div class="dish-body">
         <h3>Crevettes grillées, citron confit</h3>
         <p>Grosses crevettes grillées, citron confit au feu, filet d'huile d'olive.</p>
@@ -1569,7 +320,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2815%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/filet-de-boeuf-grille-sauce-au-poivre.jpg" alt="">
       <div class="dish-body">
         <h3>Filet de bœuf grillé, sauce au poivre</h3>
         <p>Filet de bœuf grillé à la minute, sauce au poivre et herbes fraîches.</p>
@@ -1578,7 +329,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2816%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/ragout-de-boeuf-mijote.jpg" alt="">
       <div class="dish-body">
         <h3>Ragoût de bœuf mijoté</h3>
         <p>Bœuf mijoté longuement avec carottes et pommes de terre, sauce riche.</p>
@@ -1587,7 +338,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2817%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/poisson-entier-grille-citron.jpg" alt="">
       <div class="dish-body">
         <h3>Poisson entier grillé, citron</h3>
         <p>Poisson entier grillé aux épices, servi avec citron confit et crudités.</p>
@@ -1601,7 +352,7 @@
     <h3 class="cat-title">Desserts</h3>
     <div class="dish-row">
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2818%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/fondant-au-chocolat.jpg" alt="">
       <div class="dish-body">
         <h3>Fondant au chocolat</h3>
         <p>Gâteau au chocolat mi-cuit, cœur coulant, servi tiède.</p>
@@ -1610,7 +361,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2819%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/glace-vanille-caramel.jpg" alt="">
       <div class="dish-body">
         <h3>Glace vanille, caramel</h3>
         <p>Glace artisanale à la vanille, coulis de caramel maison.</p>
@@ -1619,7 +370,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2820%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/pasteque-fraiche.jpg" alt="">
       <div class="dish-body">
         <h3>Pastèque fraîche</h3>
         <p>Tranche de pastèque bien fraîche, idéale pour finir le repas.</p>
@@ -1628,7 +379,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2821%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/salade-de-fruits-frais.jpg" alt="">
       <div class="dish-body">
         <h3>Salade de fruits frais</h3>
         <p>Fruits de saison coupés minute, un dessert léger et coloré.</p>
@@ -1637,7 +388,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2822%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/creme-brulee-a-la-vanille.jpg" alt="">
       <div class="dish-body">
         <h3>Crème brûlée à la vanille</h3>
         <p>Crème onctueuse à la vanille, croûte de sucre caramélisée.</p>
@@ -1646,7 +397,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2823%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/tarte-au-citron-meringuee.jpg" alt="">
       <div class="dish-body">
         <h3>Tarte au citron meringuée</h3>
         <p>Pâte sablée, crème citron acidulée et meringue légère.</p>
@@ -1660,7 +411,7 @@
     <h3 class="cat-title">Boissons</h3>
     <div class="dish-row">
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2824%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/jus-de-gingembre-maison.jpg" alt="">
       <div class="dish-body">
         <h3>Jus de gingembre maison</h3>
         <p>Gingembre frais, citron et un soupçon de miel local, servi bien frais.</p>
@@ -1669,7 +420,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2825%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/cafe-moulu-maison.jpg" alt="">
       <div class="dish-body">
         <h3>Café moulu maison</h3>
         <p>Café torréfié local, moulu et infusé à la demande.</p>
@@ -1678,7 +429,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2826%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/jus-d-orange-presse.jpg" alt="">
       <div class="dish-body">
         <h3>Jus d'orange pressé</h3>
         <p>Oranges fraîches pressées minute, sans sucre ajouté.</p>
@@ -1687,7 +438,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2827%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/smoothie-mangue-passion.jpg" alt="">
       <div class="dish-body">
         <h3>Smoothie mangue-passion</h3>
         <p>Mangue et fruit de la passion mixés minute, feuille de menthe fraîche.</p>
@@ -1696,7 +447,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2828%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/eau-de-coco-fraiche.jpg" alt="">
       <div class="dish-body">
         <h3>Eau de coco fraîche</h3>
         <p>Servie directement dans la noix de coco, fraîche et naturellement sucrée.</p>
@@ -1705,7 +456,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2829%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/chocolat-chaud-maison.jpg" alt="">
       <div class="dish-body">
         <h3>Chocolat chaud maison</h3>
         <p>Chocolat fondu et lait chaud, chantilly maison.</p>
@@ -1714,7 +465,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2830%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/vin-de-palme-traditionnel.jpg" alt="">
       <div class="dish-body">
         <h3>Vin de palme traditionnel</h3>
         <p>Boisson locale fermentée, selon arrivage, servie fraîche dans un gobelet traditionnel.</p>
@@ -1723,7 +474,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2831%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/biere-locale-33cl.jpg" alt="">
       <div class="dish-body">
         <h3>Bière locale (33cl)</h3>
         <p>Bière blonde pression ou bouteille, bien fraîche.</p>
@@ -1738,7 +489,7 @@
     <p class="wine-intro">Une sélection de grands flacons pour sublimer un moment d'exception.</p>
     <div class="dish-row">
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2832%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/champagne-brut-la-bouteille.jpg" alt="">
       <div class="dish-body">
         <h3>Champagne brut, la bouteille</h3>
         <p>Champagne brut millésimé, servi frais pour les grandes occasions.</p>
@@ -1747,7 +498,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2833%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/bordeaux-grand-cru-la-bouteille.jpg" alt="">
       <div class="dish-body">
         <h3>Bordeaux grand cru, la bouteille</h3>
         <p>Grand cru classé, robe profonde et tanins soyeux, à décanter.</p>
@@ -1756,7 +507,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2834%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/chablis-premier-cru-la-bouteille.jpg" alt="">
       <div class="dish-body">
         <h3>Chablis premier cru, la bouteille</h3>
         <p>Blanc minéral et élégant, parfait avec le poisson braisé.</p>
@@ -1765,7 +516,7 @@
       </div>
     </div>
     <div class="dish-card">
-      <img class="dish-art" loading="lazy" decoding="async" src="photos/t%C3%A9l%C3%A9chargement%20%2835%29.jpg" alt="">
+      <img class="dish-art" loading="lazy" decoding="async" src="photos/rose-de-provence-la-bouteille.jpg" alt="">
       <div class="dish-body">
         <h3>Rosé de Provence, la bouteille</h3>
         <p>Rosé pâle et délicat, notes d'agrumes et de fleurs blanches.</p>
@@ -1821,7 +572,7 @@
 <section class="story">
   <img class="story-art" loading="lazy" decoding="async" src="photos/restaurant-story.jpg" alt="">
   <div>
-    <div class="section-head" style="margin-bottom:26px;">
+    <div class="section-head story-section-head">
       <div>
         <div class="tag">Notre histoire</div>
         <h2>Une cuisine de quartier, pensée en famille</h2>
@@ -1841,10 +592,10 @@
     </div>
   </div>
   <div class="gallery-grid">
-    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo" onclick="openLightbox(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(this);}"><img class="gallery-img" src="photos/marmite-feu-de-bois.jpg" alt="Marmite mijotant sur un feu de bois"></div>
-    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo" onclick="openLightbox(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(this);}"><img class="gallery-img" src="photos/etal-epices-marche.jpg" alt="Étal d'épices colorées au marché"></div>
-    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo" onclick="openLightbox(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(this);}"><img class="gallery-img" src="photos/table-dressee.jpg" alt="Table dressée pour le dîner, ambiance chaleureuse"></div>
-    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo" onclick="openLightbox(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(this);}"><img class="gallery-img" src="photos/coucher-soleil-cote.jpg" alt="Coucher de soleil sur la côte, palmiers"></div>
+    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo"><img class="gallery-img" src="photos/marmite-feu-de-bois.jpg" alt="Marmite mijotant sur un feu de bois"></div>
+    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo"><img class="gallery-img" src="photos/etal-epices-marche.jpg" alt="Étal d'épices colorées au marché"></div>
+    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo"><img class="gallery-img" src="photos/table-dressee.jpg" alt="Table dressée pour le dîner, ambiance chaleureuse"></div>
+    <div class="gallery-item" role="button" tabindex="0" aria-label="Agrandir la photo"><img class="gallery-img" src="photos/coucher-soleil-cote.jpg" alt="Coucher de soleil sur la côte, palmiers"></div>
   </div>
 </section>
 
@@ -2009,216 +760,13 @@
   </div>
 </footer>
 
-<script>
-(function () {
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  document.querySelectorAll('.dish-card').forEach(function (card) {
-    var bounds;
-    function onMove(e) {
-      bounds = bounds || card.getBoundingClientRect();
-      var px = (e.clientX - bounds.left) / bounds.width;
-      var py = (e.clientY - bounds.top) / bounds.height;
-      var rx = (0.5 - py) * 14;
-      var ry = (px - 0.5) * 14;
-      card.style.transform = 'perspective(700px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateY(-6px)';
-      card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
-      card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-    }
-    card.addEventListener('mouseenter', function () { bounds = card.getBoundingClientRect(); card.classList.add('tilting'); });
-    card.addEventListener('mousemove', onMove);
-    card.addEventListener('mouseleave', function () {
-      card.classList.remove('tilting');
-      card.style.transform = '';
-      bounds = null;
-    });
-  });
 
-  var canvas = document.querySelector('.hero-steam');
-  if (canvas && canvas.getContext) {
-    var ctx = canvas.getContext('2d');
-    var hero = document.querySelector('.hero');
-    var W, H, particles;
 
-    function resize() {
-      W = canvas.width = hero.clientWidth;
-      H = canvas.height = hero.clientHeight;
-    }
-    function spawn() {
-      return {
-        x: W * (0.62 + Math.random() * 0.36),
-        y: H + 20 + Math.random() * 60,
-        r: 18 + Math.random() * 30,
-        speed: 0.25 + Math.random() * 0.35,
-        drift: (Math.random() - 0.5) * 0.4,
-        life: 0,
-        maxLife: 260 + Math.random() * 160
-      };
-    }
-    resize();
-    window.addEventListener('resize', resize);
-    particles = Array.from({ length: 14 }, function () {
-      var p = spawn();
-      p.y = Math.random() * H;
-      p.life = Math.random() * p.maxLife;
-      return p;
-    });
 
-    function tick() {
-      ctx.clearRect(0, 0, W, H);
-      particles.forEach(function (p) {
-        p.y -= p.speed;
-        p.x += p.drift;
-        p.life++;
-        var t = p.life / p.maxLife;
-        var alpha = Math.sin(Math.PI * t) * 0.16;
-        var grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r);
-        grad.addColorStop(0, 'rgba(245,197,24,' + alpha + ')');
-        grad.addColorStop(1, 'rgba(245,197,24,0)');
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fill();
-        if (p.life > p.maxLife || p.y < -40) {
-          Object.assign(p, spawn());
-        }
-      });
-      requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-})();
-</script>
 
-<script>
-(function () {
-  var RESTAURANT_EMAIL = "jospinfaleti1@gmail.com";
-  var form = document.getElementById("resForm");
-  var status = document.getElementById("resStatus");
-  if (!form) return;
 
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var data = new FormData(form);
-    var nom = (data.get("nom") || "").toString();
-    var tel = (data.get("telephone") || "").toString();
-    var email = (data.get("email") || "").toString();
-    var personnes = (data.get("personnes") || "").toString();
-    var date = (data.get("date") || "").toString();
-    var heure = (data.get("heure") || "").toString();
-    var message = (data.get("message") || "").toString();
 
-    var subjectDetails = [];
-    if (personnes) subjectDetails.push(personnes + " pers.");
-    if (date) subjectDetails.push(date);
-    if (heure) subjectDetails.push(heure);
-    var subject = "Réservation pour " + nom + (subjectDetails.length ? " (" + subjectDetails.join(", ") + ")" : "");
-    var body = [
-      "Nouvelle demande de réservation pour Pino Restau",
-      "",
-      "Nom : " + nom,
-      "Téléphone : " + tel,
-      "Email : " + (email || "non renseigné"),
-      "Nombre de personnes : " + (personnes || "non précisé"),
-      "Date souhaitée : " + (date || "non précisée"),
-      "Heure souhaitée : " + (heure || "non précisée"),
-      "Message : " + (message || "aucun")
-    ].join("\n");
-
-    var fullText = "À : " + RESTAURANT_EMAIL + String.fromCharCode(10)
-      + "Objet : " + subject + String.fromCharCode(10) + String.fromCharCode(10)
-      + body;
-
-    function showFallback() {
-      status.innerHTML = "Voici votre demande, copiez-la et envoyez-la par email à <strong>" + RESTAURANT_EMAIL + "</strong> :<br><textarea readonly style='width:100%; margin-top:8px; min-height:120px; background:var(--bg); color:var(--text); border:1px solid var(--card-border); border-radius:5px; padding:10px; font-family:inherit; font-size:0.85rem;'>" + fullText.replace(/</g, "&lt;") + "</textarea>";
-      status.className = "res-status ok";
-    }
-
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(fullText).then(function () {
-        status.innerHTML = "Demande copiée dans le presse-papiers ! Collez-la dans un email à <strong>" + RESTAURANT_EMAIL + "</strong> (ou dans un SMS, WhatsApp...).";
-        status.className = "res-status ok";
-      }).catch(showFallback);
-    } else {
-      showFallback();
-    }
-  });
-
-  var WHATSAPP_NUMBER = "2290154263266";
-  var waBtn = document.getElementById("resWhatsapp");
-  if (waBtn) {
-    waBtn.addEventListener("click", function () {
-      var data = new FormData(form);
-      var nom = (data.get("nom") || "").toString();
-      var personnes = (data.get("personnes") || "").toString();
-      var date = (data.get("date") || "").toString();
-      var heure = (data.get("heure") || "").toString();
-      var message = (data.get("message") || "").toString();
-
-      var text = [
-        "Bonjour Pino Restau, je souhaite réserver une table.",
-        "Nom : " + (nom || "non renseigné"),
-        personnes ? ("Nombre de personnes : " + personnes) : null,
-        date ? ("Date : " + date) : null,
-        heure ? ("Heure : " + heure) : null,
-        message ? ("Message : " + message) : null
-      ].filter(Boolean).join(String.fromCharCode(10));
-
-      var waUrl = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
-      var waLink = document.createElement("a");
-      waLink.href = waUrl;
-      waLink.target = "_blank";
-      waLink.rel = "noopener noreferrer";
-      document.body.appendChild(waLink);
-      waLink.click();
-      document.body.removeChild(waLink);
-
-      status.innerHTML = "WhatsApp devrait s'ouvrir dans un nouvel onglet. Rien ne s'est passé ? <a href='" + waUrl + "' target='_blank' rel='noopener noreferrer' style='color:inherit; text-decoration:underline;'>Cliquez ici pour l'ouvrir manuellement</a>.";
-      status.className = "res-status ok";
-    });
-  }
-})();
-</script>
-
-<script>
-(function () {
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var targets = document.querySelectorAll('.dish-card, .gallery-item, .testimonial-card, .cat-title, .story-art, .story > div, .feature-card, .faq-item, .contact-side');
-  if (!('IntersectionObserver' in window) || !targets.length) return;
-  targets.forEach(function (el) { el.classList.add('reveal'); });
-  var obs = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        obs.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-  targets.forEach(function (el) { obs.observe(el); });
-})();
-</script>
-
-<script>
-(function () {
-  var tabs = document.querySelectorAll('.category-tabs a');
-  var cats = document.querySelectorAll('.menu-category');
-  if (!tabs.length || !cats.length || !('IntersectionObserver' in window)) return;
-
-  function setActive(id) {
-    tabs.forEach(function (tab) {
-      tab.classList.toggle('active', tab.getAttribute('data-cat') === id);
-    });
-  }
-
-  var obs = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) setActive(entry.target.id);
-    });
-  }, { rootMargin: '-140px 0px -60% 0px', threshold: 0 });
-
-  cats.forEach(function (cat) { obs.observe(cat); });
-})();
-</script>
 
 <button type="button" class="cart-fab" id="cartFab" aria-label="Ouvrir le panier">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
@@ -2236,7 +784,7 @@
   <div class="cart-body" id="cartBody">
     <p class="cart-empty" id="cartEmpty">Votre panier est vide. Ajoutez des plats depuis le menu.</p>
   </div>
-  <div class="cart-summary" id="cartSummary" style="display:none;">
+  <div class="cart-summary" id="cartSummary">
     <div class="cart-total-row"><span>Total</span><span class="mono" id="cartTotal">0 FCFA</span></div>
     <form class="cart-mini-form" id="cartForm">
       <label>
@@ -2255,7 +803,7 @@
           <option value="Livraison">Livraison</option>
         </select>
       </label>
-      <label id="cartAddressWrap" style="display:none;">
+      <label id="cartAddressWrap">
         <span>Adresse de livraison</span>
         <input type="text" name="adresse" placeholder="Quartier, rue, repère...">
       </label>
@@ -2272,459 +820,24 @@
   </div>
 </aside>
 
-<script>
-(function () {
-  var RESTAURANT_EMAIL = "jospinfaleti1@gmail.com";
-  var WHATSAPP_NUMBER = "2290154263266";
-  var STORAGE_KEY = "pinoRestauCart";
 
-  var cart = [];
-  try {
-    var saved = localStorage.getItem(STORAGE_KEY);
-    if (saved) cart = JSON.parse(saved) || [];
-  } catch (e) { cart = []; }
 
-  var fab = document.getElementById("cartFab");
-  var badge = document.getElementById("cartBadge");
-  var overlay = document.getElementById("cartOverlay");
-  var drawer = document.getElementById("cartDrawer");
-  var closeBtn = document.getElementById("cartClose");
-  var body = document.getElementById("cartBody");
-  var emptyMsg = document.getElementById("cartEmpty");
-  var summary = document.getElementById("cartSummary");
-  var totalEl = document.getElementById("cartTotal");
-  var form = document.getElementById("cartForm");
-  var modeSelect = document.getElementById("cartMode");
-  var addressWrap = document.getElementById("cartAddressWrap");
-  var copyBtn = document.getElementById("cartCopy");
-  var waBtn = document.getElementById("cartWhatsapp");
-  var status = document.getElementById("cartStatus");
 
-  function formatFcfa(n) {
-    return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " FCFA";
-  }
-
-  function save() {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(cart)); } catch (e) {}
-  }
-
-  function total() {
-    return cart.reduce(function (sum, it) { return sum + it.price * it.qty; }, 0);
-  }
-
-  function render() {
-    badge.textContent = cart.reduce(function (s, it) { return s + it.qty; }, 0);
-    badge.classList.toggle("show", cart.length > 0);
-
-    if (!cart.length) {
-      emptyMsg.style.display = "block";
-      summary.style.display = "none";
-      var items0 = body.querySelectorAll(".cart-item");
-      items0.forEach(function (el) { el.remove(); });
-      return;
-    }
-
-    emptyMsg.style.display = "none";
-    summary.style.display = "block";
-
-    var items = body.querySelectorAll(".cart-item");
-    items.forEach(function (el) { el.remove(); });
-
-    cart.forEach(function (it, idx) {
-      var row = document.createElement("div");
-      row.className = "cart-item";
-      row.innerHTML =
-        '<div><div class="cart-item-name">' + it.name + '</div>' +
-        '<div class="cart-item-price mono">' + formatFcfa(it.price) + ' / unité</div></div>' +
-        '<div class="cart-item-total mono">' + formatFcfa(it.price * it.qty) + '</div>' +
-        '<div class="cart-item-controls">' +
-        '<button type="button" class="qty-btn" data-action="dec" data-idx="' + idx + '">−</button>' +
-        '<span class="qty-value mono">' + it.qty + '</span>' +
-        '<button type="button" class="qty-btn" data-action="inc" data-idx="' + idx + '">+</button>' +
-        '<button type="button" class="cart-item-remove" data-action="remove" data-idx="' + idx + '">Retirer</button>' +
-        '</div>';
-      body.insertBefore(row, emptyMsg);
-    });
-
-    totalEl.textContent = formatFcfa(total());
-    save();
-  }
-
-  function bump(el) {
-    if (!el) return;
-    el.classList.remove("bump");
-    void el.offsetWidth;
-    el.classList.add("bump");
-  }
-
-  function addToCart(name, price, btn) {
-    var existing = cart.find(function (it) { return it.name === name; });
-    if (existing) { existing.qty += 1; } else { cart.push({ name: name, price: price, qty: 1 }); }
-    render();
-    bump(badge);
-    bump(fab);
-    var navBadgeEl = document.getElementById("siteNavCartBadge");
-    if (navBadgeEl) bump(navBadgeEl);
-    if (btn) {
-      var original = btn.textContent;
-      btn.textContent = "Ajouté ✓";
-      btn.classList.add("just-added");
-      setTimeout(function () {
-        btn.textContent = original;
-        btn.classList.remove("just-added");
-      }, 1100);
-    }
-  }
-
-  document.addEventListener("click", function (e) {
-    var addBtn = e.target.closest(".add-cart-btn");
-    if (addBtn) {
-      addToCart(addBtn.getAttribute("data-name"), parseInt(addBtn.getAttribute("data-price"), 10), addBtn);
-      return;
-    }
-    var qtyBtn = e.target.closest(".qty-btn, .cart-item-remove");
-    if (qtyBtn) {
-      var idx = parseInt(qtyBtn.getAttribute("data-idx"), 10);
-      var action = qtyBtn.getAttribute("data-action");
-      if (action === "inc") cart[idx].qty += 1;
-      if (action === "dec") { cart[idx].qty -= 1; if (cart[idx].qty <= 0) cart.splice(idx, 1); }
-      if (action === "remove") cart.splice(idx, 1);
-      render();
-    }
-  });
-
-  function openCart() {
-    overlay.classList.add("open");
-    drawer.classList.add("open");
-    drawer.setAttribute("aria-hidden", "false");
-  }
-  function closeCart() {
-    overlay.classList.remove("open");
-    drawer.classList.remove("open");
-    drawer.setAttribute("aria-hidden", "true");
-  }
-  fab.addEventListener("click", openCart);
-  closeBtn.addEventListener("click", closeCart);
-  overlay.addEventListener("click", closeCart);
-
-  modeSelect.addEventListener("change", function () {
-    addressWrap.style.display = modeSelect.value === "Livraison" ? "flex" : "none";
-  });
-
-  function buildOrderText() {
-    var data = new FormData(form);
-    var nom = (data.get("nom") || "").toString();
-    var tel = (data.get("telephone") || "").toString();
-    var mode = (data.get("mode") || "").toString();
-    var adresse = (data.get("adresse") || "").toString();
-    var notes = (data.get("notes") || "").toString();
-
-    var lines = ["Nouvelle commande pour Pino Restau", ""];
-    cart.forEach(function (it) {
-      lines.push(it.qty + " x " + it.name + " : " + formatFcfa(it.price * it.qty));
-    });
-    lines.push("");
-    lines.push("Total : " + formatFcfa(total()));
-    lines.push("");
-    lines.push("Nom : " + nom);
-    lines.push("Téléphone : " + tel);
-    lines.push("Mode : " + mode);
-    if (mode === "Livraison") lines.push("Adresse : " + (adresse || "non renseignée"));
-    lines.push("Notes : " + (notes || "aucune"));
-    return { nom: nom, tel: tel, text: lines.join(String.fromCharCode(10)) };
-  }
-
-  function validate() {
-    if (!cart.length) {
-      status.textContent = "Votre panier est vide.";
-      status.className = "res-status err";
-      return false;
-    }
-    if (!form.reportValidity()) {
-      status.textContent = "Merci de renseigner votre nom et téléphone.";
-      status.className = "res-status err";
-      return false;
-    }
-    return true;
-  }
-
-  copyBtn.addEventListener("click", function () {
-    if (!validate()) return;
-    var order = buildOrderText();
-    var fullText = "À : " + RESTAURANT_EMAIL + String.fromCharCode(10) +
-      "Objet : Commande de " + order.nom + String.fromCharCode(10) + String.fromCharCode(10) +
-      order.text;
-
-    function showFallback() {
-      status.innerHTML = "Voici votre commande, copiez-la et envoyez-la par email à <strong>" + RESTAURANT_EMAIL + "</strong> :<br><textarea readonly style='width:100%; margin-top:8px; min-height:140px; background:var(--bg); color:var(--text); border:1px solid var(--card-border); border-radius:5px; padding:10px; font-family:inherit; font-size:0.82rem;'>" + fullText.replace(/</g, "&lt;") + "</textarea>";
-      status.className = "res-status ok";
-    }
-
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(fullText).then(function () {
-        status.innerHTML = "Commande copiée dans le presse-papiers ! Collez-la dans un email à <strong>" + RESTAURANT_EMAIL + "</strong>.";
-        status.className = "res-status ok";
-      }).catch(showFallback);
-    } else {
-      showFallback();
-    }
-  });
-
-  waBtn.addEventListener("click", function () {
-    if (!validate()) return;
-    var order = buildOrderText();
-    var waUrl = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(order.text);
-    var waLink = document.createElement("a");
-    waLink.href = waUrl;
-    waLink.target = "_blank";
-    waLink.rel = "noopener noreferrer";
-    document.body.appendChild(waLink);
-    waLink.click();
-    document.body.removeChild(waLink);
-
-    status.innerHTML = "WhatsApp devrait s'ouvrir dans un nouvel onglet avec votre commande prête à envoyer.";
-    status.className = "res-status ok";
-  });
-
-  render();
-})();
-</script>
-
-<script>
-(function () {
-  var dropdown = document.getElementById('menuDropdown');
-  var toggle = document.getElementById('menuDropdownToggle');
-  if (!dropdown || !toggle) return;
-
-  function close() {
-    dropdown.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-  }
-  function toggleOpen() {
-    var isOpen = dropdown.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  }
-
-  toggle.addEventListener('click', function (e) {
-    e.preventDefault();
-    toggleOpen();
-  });
-
-  dropdown.querySelectorAll('.menu-dropdown-list a').forEach(function (link) {
-    link.addEventListener('click', close);
-  });
-
-  document.addEventListener('click', function (e) {
-    if (!dropdown.contains(e.target)) close();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') close();
-  });
-})();
-</script>
 
 <button type="button" class="back-to-top" id="backToTop" aria-label="Retour en haut de page">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
 </button>
 
-<script>
-(function () {
-  var burger = document.getElementById('siteNavBurger');
-  var nav = document.getElementById('siteNav');
-  var mobileNav = document.getElementById('siteNavMobile');
-  if (burger && nav) {
-    burger.addEventListener('click', function () {
-      var isOpen = nav.classList.toggle('mobile-open');
-      burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    });
-    if (mobileNav) {
-      mobileNav.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
-          nav.classList.remove('mobile-open');
-          burger.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-  }
 
-  var navCartBtn = document.getElementById('siteNavCart');
-  var cartFab = document.getElementById('cartFab');
-  if (navCartBtn && cartFab) {
-    navCartBtn.addEventListener('click', function () { cartFab.click(); });
-  }
 
-  var srcBadge = document.getElementById('cartBadge');
-  var navBadge = document.getElementById('siteNavCartBadge');
-  if (srcBadge && navBadge) {
-    var syncBadge = function () {
-      navBadge.textContent = srcBadge.textContent;
-      navBadge.hidden = !srcBadge.classList.contains('show');
-    };
-    syncBadge();
-    new MutationObserver(syncBadge).observe(srcBadge, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['class'] });
-  }
 
-  var backToTop = document.getElementById('backToTop');
-  if (backToTop) {
-    var onScroll = function () {
-      if (window.scrollY > 700) backToTop.classList.add('show');
-      else backToTop.classList.remove('show');
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    backToTop.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  }
-})();
-</script>
-
-<style>
-  .gallery-item {
-    cursor: zoom-in;
-    transition: transform 0.3s cubic-bezier(.2,.8,.2,1);
-  }
-  .gallery-item:hover { transform: translateY(-4px); }
-  .lightbox {
-    position: fixed;
-    inset: 0;
-    background: rgba(7, 43, 26, 0.94);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 200;
-    padding: 40px;
-    cursor: zoom-out;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.3s ease, visibility 0s linear 0.3s;
-  }
-  .lightbox.is-open {
-    opacity: 1;
-    visibility: visible;
-    transition: opacity 0.3s ease, visibility 0s linear 0s;
-  }
-  .lightbox-img {
-    max-width: min(1100px, 92vw);
-    max-height: 88vh;
-    border-radius: 8px;
-    box-shadow: 0 30px 80px rgba(0,0,0,0.5);
-    cursor: default;
-    transform: scale(0.94);
-    transition: transform 0.3s cubic-bezier(.2,.8,.2,1);
-  }
-  .lightbox.is-open .lightbox-img { transform: scale(1); }
-  .lightbox-close {
-    position: absolute;
-    top: 24px;
-    right: 24px;
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    border: 1px solid rgba(246,239,226,0.4);
-    background: rgba(255,255,255,0.08);
-    color: #f6efe2;
-    font-size: 1.6rem;
-    line-height: 1;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: background 0.2s ease, transform 0.2s ease;
-  }
-  .lightbox-close:hover { background: rgba(255,255,255,0.18); transform: rotate(90deg); }
-  @media (max-width: 700px) {
-    .lightbox { padding: 20px; }
-    .lightbox-close { top: 14px; right: 14px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .lightbox, .lightbox-img, .lightbox-close, .gallery-item { transition: none; }
-  }
-
-  @keyframes badgePop {
-    0% { transform: scale(1); }
-    35% { transform: scale(1.45); }
-    60% { transform: scale(0.9); }
-    100% { transform: scale(1); }
-  }
-  .cart-badge.bump, .site-nav-cart-badge.bump { animation: badgePop 0.45s cubic-bezier(.2,.8,.2,1); }
-  .cart-fab.bump { animation: badgePop 0.4s cubic-bezier(.2,.8,.2,1); }
-  @media (prefers-reduced-motion: reduce) {
-    .cart-badge.bump, .site-nav-cart-badge.bump, .cart-fab.bump { animation: none; }
-  }
-
-  .site-nav-icon-btn { transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s cubic-bezier(.2,.8,.2,1); }
-  .site-nav-icon-btn:hover { transform: translateY(-2px) scale(1.06); }
-  .btn-primary:active { transform: translateY(0) scale(0.97); }
-  .add-cart-btn { transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease; }
-  .add-cart-btn:active { transform: scale(0.96); }
-
-  .trust-strip, #menu, .features, .story, #gallery, #testimonials, #faq, .info-bar, #contact, footer {
-    --bg: #e8f4fc;
-    --bg-raised: #ffffff;
-    --text: #0b1f33;
-    --text-soft: #46596b;
-    --accent: #0a6ebd;
-    --accent-strong: #07508a;
-    --card-border: rgba(11, 31, 51, 0.14);
-    --on-accent: #ffffff;
-    background: var(--bg);
-    color: var(--text);
-  }
-  .trust-strip, .info-bar { background: var(--bg-raised); }
-  .features .feature-card { background: var(--bg-raised); }
-  .features .feature-icon { background: rgba(10, 110, 189, 0.1); }
-  .dish-card:hover, .features .feature-card:hover, .testimonial-card:hover { border-color: rgba(10, 110, 189, 0.45); }
-  #contact .btn-primary { background: var(--accent); color: #ffffff; }
-  #contact .btn-primary:hover { box-shadow: 0 10px 22px rgba(10, 110, 189, 0.35); }
-  .res-form input:focus, .res-form textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(10, 110, 189, 0.18); }
-  footer {
-    --bg: #0a2a4a;
-    --bg-raised: #0a2a4a;
-    --text: #ffffff;
-    --text-soft: #cfe3f3;
-    --accent-strong: #ffd34d;
-    --card-border: rgba(255, 255, 255, 0.2);
-  }
-</style>
 
 <div class="lightbox" id="lightbox" aria-hidden="true">
   <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fermer l'aperçu">&times;</button>
   <img class="lightbox-img" id="lightboxImg" src="" alt="">
 </div>
 
-<script>
-  var lastFocusedBeforeLightbox = null;
-  function openLightbox(el) {
-    var img = el.querySelector('img');
-    var lb = document.getElementById('lightbox');
-    var lbImg = document.getElementById('lightboxImg');
-    if (!img || !lb || !lbImg) return;
-    lbImg.src = img.src;
-    lbImg.alt = img.alt;
-    lb.classList.add('is-open');
-    lb.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-    lastFocusedBeforeLightbox = document.activeElement;
-    var closeBtn = document.getElementById('lightboxClose');
-    if (closeBtn) closeBtn.focus();
-  }
-  function closeLightbox() {
-    var lb = document.getElementById('lightbox');
-    if (!lb || !lb.classList.contains('is-open')) return;
-    lb.classList.remove('is-open');
-    lb.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-    if (lastFocusedBeforeLightbox) lastFocusedBeforeLightbox.focus();
-  }
-  (function () {
-    var lb = document.getElementById('lightbox');
-    var closeBtn = document.getElementById('lightboxClose');
-    if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
-    if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLightbox(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLightbox(); });
-  })();
-</script>
+
 </body>
 </html>
 

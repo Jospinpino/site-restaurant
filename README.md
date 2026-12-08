@@ -1,46 +1,46 @@
-# Pino Restau : site vitrine d'un restaurant
+# Pino Restau
 
-Site web vitrine d'un restaurant de cuisine béninoise situé à Abomey-Calavi (Tankpè). Il présente les plats signature, l'histoire du lieu, une galerie de photos, les avis des clients et une section pour réserver une table.
+Site vitrine de Pino Restau, un restaurant de cuisine béninoise situé à Tankpè, Abomey-Calavi.
 
-## Contenu du site
+Le site présente le restaurant, son menu, sa galerie de photos et les avis clients. Il permet également de faire une demande de réservation et de préparer une commande à envoyer par email ou WhatsApp.
 
-- **Navigation** : menu, galerie, avis, FAQ et réservation
-- **Accueil** : présentation de la cuisine béninoise du restaurant
-- **Plats signature** : les plats mis en avant, avec leurs photos
-- **Une expérience pensée pour vous** : ce que propose le restaurant à ses clients
-- **Une cuisine de quartier, pensée en famille** : l'histoire du restaurant
-- **Galerie** : photos agrandissables du restaurant et des plats
-- **Avis** : témoignages des clients habitués
-- **FAQ** : les informations pratiques
-- **Réservation** : section pour réserver une table
+## Fonctionnalités
+
+- Navigation adaptée aux mobiles
+- Présentation du restaurant et de ses plats
+- Galerie photo avec aperçu agrandi
+- Avis clients et questions fréquentes
+- Formulaire de réservation
+- Panier et préparation de commande par email ou WhatsApp
 
 ## Technologies
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 
-## Utiliser le projet
+## Lancer le site
 
-Le site tient dans un seul fichier, sans installation ni dépendance.
+Aucune installation ni dépendance n'est nécessaire. Clone le dépôt, puis ouvre `index.html` dans un navigateur.
 
 ```bash
 git clone https://github.com/Jospinpino/site-restaurant.git
 cd site-restaurant
 ```
 
-Ouvre ensuite `index.html` dans ton navigateur.
+## Fichiers
 
-## Structure du projet
-
-```
+```text
 site-restaurant/
-├── index.html      # Page complète du site
-├── photos/         # Photos du restaurant et des plats
+├── index.html
+├── style.css
+├── script.js
+├── photos/
 └── README.md
 ```
 
 ## Auteur
 
-**Jospin FALETI**, étudiant en Génie Logiciel à l'IFRI (Université d'Abomey-Calavi, Bénin)
+**Jospin FALETI** — étudiant en Génie Logiciel à l'IFRI, Université d'Abomey-Calavi.
+
 [LinkedIn](https://linkedin.com/in/jospin-faleti-9a6a0124a) · [Portfolio](https://jospinpino.github.io/jospin-portfolio)
