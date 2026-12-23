@@ -2,7 +2,7 @@
 
 Site vitrine de Pino Restau, un restaurant de cuisine béninoise situé à Tankpè, Abomey-Calavi.
 
-Le site présente le restaurant, son menu, sa galerie de photos et les avis clients. Il permet également de faire une demande de réservation et de préparer une commande à envoyer par email ou WhatsApp.
+Le site présente le restaurant, son menu, sa galerie de photos et les avis clients. Il permet également de faire une demande de réservation et de préparer une commande à envoyer par email ou WhatsApp directement.
 
 ## Fonctionnalités
 
